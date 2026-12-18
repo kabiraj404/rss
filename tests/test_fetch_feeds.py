@@ -46,6 +46,10 @@ def create_mock_config_file(tmp_path):
         "site_description": "Test Description",
         "site_link": "http://example.com",
         "generator": "TestGenerator/1.0",
+        "other_reader": {
+            "url": "work/",
+            "label": "Work Feeds"
+        },
         "output_files": {
             "rss": "test_rss.xml",
             "feeds": "test_feeds.xml",
@@ -254,6 +258,7 @@ def test_generate_latest_rss(hub):
     assert os.path.exists(rss_file)
     with open(rss_file, "r") as f:
         content = f.read()
+        assert 'href="./test_rss.xml"' in content
         assert "<title>Test Site</title>" in content
         assert "<link>http://example.com</link>" in content
         assert "<description>Test Description</description>" in content
@@ -269,6 +274,7 @@ def test_generate_latest_feeds(hub):
     with open(feeds_file, "r") as f:
         content = f.read()
 
+        assert 'href="test_feeds.xml"' in content
         assert "<title>Feed 1</title>" in content
 
 
@@ -283,6 +289,44 @@ def test_generate_html(hub):
         assert "Test Site" in content
         assert "Test Description" in content
         assert "Latest Articles" in content
+        assert 'href="work/">Work Feeds</a>' in content
+
+
+def test_output_directory_keeps_reader_files_separate(
+    tmp_path, opml_file, config_file
+):
+    personal_dir = tmp_path / "personal"
+    work_dir = tmp_path / "work"
+    personal_hub = RSSHub(
+        opml_file=opml_file,
+        config_file=config_file,
+        output_dir=str(personal_dir),
+    )
+    work_hub = RSSHub(
+        opml_file=opml_file,
+        config_file=config_file,
+        output_dir=str(work_dir),
+    )
+
+    for reader in (personal_hub, work_hub):
+        reader.generate_latest_rss()
+        reader.generate_latest_feeds()
+        reader.generate_html(reader.generate_site_data())
+
+    assert (personal_dir / "test_index.html").exists()
+    assert (work_dir / "test_index.html").exists()
+    assert (personal_dir / "test_rss.xml").exists()
+    assert (work_dir / "test_rss.xml").exists()
+    assert (personal_dir / "test_feeds.xml").exists()
+    assert (work_dir / "test_feeds.xml").exists()
+    assert not (tmp_path / "test_index.html").exists()
+    assert os.path.exists(
+        personal_dir
+        / f"{personal_hub.generate_site_data()['asset_prefix']}custom.css"
+    )
+    assert os.path.exists(
+        work_dir / f"{work_hub.generate_site_data()['asset_prefix']}custom.css"
+    )
 
 
 def test_generate_site_data_includes_latest_entries(hub):

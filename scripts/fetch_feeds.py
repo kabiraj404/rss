@@ -4,11 +4,13 @@ lovelyRSS - Personal GitHub-based RSS hub
 Fetch and process RSS feeds from OPML file
 """
 
+import argparse
+import calendar
 import json
 import os
 import sys
-import calendar
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Dict, List, Optional
 from urllib.parse import urlsplit, urlunsplit
@@ -28,9 +30,6 @@ from utils import (
     truncate_text,
     validate_url,
 )
-
-
-from datetime import datetime, timezone, timedelta
 
 import toml
 
@@ -54,6 +53,7 @@ class RSSHub:
         opml_file: str = "feeds.opml",
         config_file: str = "config.json",
         last_run_file: str = "last_run.json",
+        output_dir: str = ".",
     ):
         # Determine which OPML file to use
         if os.path.exists(opml_file):
@@ -80,6 +80,8 @@ class RSSHub:
             self.version = pyproject["project"]["version"]
 
         self.last_run_file = last_run_file
+        self.output_dir = Path(output_dir)
+        self.output_dir.mkdir(parents=True, exist_ok=True)
         self.feeds = []
         self.all_entries = []
         self.feeds_with_updates = []
@@ -89,6 +91,9 @@ class RSSHub:
         self.jinja_env = Environment(
             loader=FileSystemLoader(template_dir), autoescape=True
         )
+
+    def _output_file(self, key: str) -> str:
+        return str(self.output_dir / self.config["output_files"][key])
 
     def parse_opml(self) -> List[Dict[str, str]]:
         """
@@ -292,7 +297,7 @@ class RSSHub:
 
     def generate_latest_rss(self):
         """Generate merged RSS file with latest entries."""
-        output_file = self.config["output_files"]["rss"]
+        output_file = self._output_file("rss")
         max_entries = self.config["max_entries"]["rss"]
 
         # Sort entries by publication date (newest first)
@@ -318,7 +323,7 @@ class RSSHub:
 
         # Add atom:link for self-reference
         atom_link = ET.SubElement(channel, "{http://www.w3.org/2005/Atom}link")
-        atom_link.set("href", f"./{output_file}")
+        atom_link.set("href", f"./{Path(output_file).name}")
         atom_link.set("rel", "self")
         atom_link.set("type", "application/rss+xml")
 
@@ -355,7 +360,7 @@ class RSSHub:
 
     def generate_latest_feeds(self):
         """Generate RSS 2.0 XML file with feeds sorted by recent updates."""
-        output_file = self.config["output_files"]["feeds"]
+        output_file = self._output_file("feeds")
 
         # Sort feeds by latest post date (more reliable than feed updated field)
         sorted_feeds = sorted(
@@ -387,7 +392,7 @@ class RSSHub:
 
         # Add atom:link for self-reference
         atom_link = ET.SubElement(channel, "atom:link")
-        atom_link.set("href", output_file.split("/")[-1])
+        atom_link.set("href", Path(output_file).name)
         atom_link.set("rel", "self")
         atom_link.set("type", "application/rss+xml")
 
@@ -593,13 +598,25 @@ class RSSHub:
             "version": self.version,
             "opml_export_url": opml_export_url,
             "ui_settings": self.config.get("ui_settings", {"horizontal_menu": True}),
+            "asset_prefix": (
+                Path(
+                    os.path.relpath(
+                        (Path(__file__).parent.parent / "static").resolve(),
+                        start=self.output_dir.resolve(),
+                    )
+                )
+                .as_posix()
+                .rstrip("/")
+                + "/"
+            ),
+            "other_reader": self.config.get("other_reader"),
         }
 
         return data
 
     def generate_html(self, site_data: dict):
         """Generate HTML page."""
-        output_file = self.config["output_files"]["html"]
+        output_file = self._output_file("html")
 
         # Render template
         template = self.jinja_env.get_template("index.html")
@@ -612,13 +629,31 @@ class RSSHub:
         print(f"✅ Generated {output_file}")
 
 
-def main():
+def main(argv=None):
     """Main function to process all feeds."""
+    parser = argparse.ArgumentParser(description="Generate a static RSS reader.")
+    parser.add_argument("--opml", default="feeds.opml", help="OPML input file")
+    parser.add_argument(
+        "--config", default="config.json", help="JSON configuration file"
+    )
+    parser.add_argument(
+        "--output-dir", default=".", help="Directory for generated files"
+    )
+    parser.add_argument(
+        "--last-run-file", default="last_run.json", help="Feed state file"
+    )
+    args = parser.parse_args(argv)
+
     print("Personal RSS Hub")
     print("=" * 40)
 
     # Initialize RSS hub
-    hub = RSSHub()
+    hub = RSSHub(
+        opml_file=args.opml,
+        config_file=args.config,
+        last_run_file=args.last_run_file,
+        output_dir=args.output_dir,
+    )
 
     # Process all feeds
     hub.process_feeds()

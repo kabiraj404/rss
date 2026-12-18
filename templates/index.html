@@ -23,7 +23,7 @@
             href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
             rel="stylesheet"
         />
-        <link rel="stylesheet" href="static/custom.css" />
+        <link rel="stylesheet" href="{{ site_data.asset_prefix }}custom.css" />
         <link
             rel="alternate"
             type="application/rss+xml"
@@ -53,6 +53,11 @@
                     <!-- <span class="meta-sep">|</span>
                     Next update in ~<span id="update-interval"></span> hours -->
                 </p>
+                {% if site_data.other_reader %}
+                <p class="minimal-meta mt-2 mb-0">
+                    <a href="{{ site_data.other_reader.url }}">{{ site_data.other_reader.label }}</a>
+                </p>
+                {% endif %}
             </header>
 
             <!-- All Feeds Section -->

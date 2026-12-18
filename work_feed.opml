@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Fraidycat Follows (Updated)</title>
+    <dateCreated>Mon, 30 Nov 2026 22:18:00 GMT</dateCreated>
+  </head>
+  <body>
+    <!-- Data and science -->
+    <outline category="Data_science" text="…and Then There&#39;s Physics" title="…and Then There&#39;s Physics" xmlUrl="https://andthentheresphysics.wordpress.com/feed/" htmlUrl="https://andthentheresphysics.wordpress.com"/>
+    <outline category="Data_science" text="NOAA Monthly Climate Report" title="NOAA Monthly Climate Report" xmlUrl="https://www.ncei.noaa.gov/access/monitoring/monthly-report/feed.rss" htmlUrl="https://www.ncei.noaa.gov/access/monitoring/monthly-report/"/>
+    <outline category="Data_science" text="RealClimate" title="RealClimate" xmlUrl="https://feeds.feedburner.com/realclimate/HYVV" htmlUrl="https://www.realclimate.org"/>
+    <outline category="Data_science" text="Science weekly" title="Science weekly" xmlUrl="https://www.science.org/action/showFeed?type=etoc&amp;feed=rss&amp;jc=science" htmlUrl="https://www.science.org/loi/science?af=R"/>
+    <outline category="Data_science" text="Carbon Brief" title="Carbon Brief" xmlUrl="https://www.carbonbrief.org/feed/" htmlUrl="https://www.carbonbrief.org/"/>
+    <outline category="Data_science" text="AGU Eos" title="AGU Eos" xmlUrl="https://eos.org/feed" htmlUrl="https://eos.org/"/>
+    <outline category="Data_science" text="Nature Briefing" title="Nature Briefing" xmlUrl="https://www.nature.com/briefing/syndication.rss" htmlUrl="https://www.nature.com/briefing"/>
+    <outline category="Data_science" text="Andrew Gelman (Statistical Modeling)" title="Andrew Gelman (Statistical Modeling)" xmlUrl="https://statmodeling.stat.columbia.edu/feed/" htmlUrl="https://statmodeling.stat.columbia.edu/"/>
+    <outline category="Data_science" text="Dynamic Ecology" title="Dynamic Ecology" xmlUrl="https://dynamicecology.wordpress.com/feed/" htmlUrl="https://dynamicecology.wordpress.com/"/>
+    <outline category="Data_science" text="Scientist Sees Squirrel" title="Scientist Sees Squirrel" xmlUrl="https://scientistseessquirrel.wordpress.com/feed/" htmlUrl="https://scientistseessquirrel.wordpress.com/"/>
+    <outline category="Data_science" text="Small Pond Science" title="Small Pond Science" xmlUrl="https://smallpondscience.com/feed/" htmlUrl="https://smallpondscience.com/"/>
+    <outline category="Data_science" text="AmeriFlux Blog" title="AmeriFlux Blog" xmlUrl="https://ameriflux.lbl.gov/community/blog/feed/" htmlUrl="https://ameriflux.lbl.gov/community/blog/"/>
+    <outline category="Data_science" text="NEON Observatory Blog" title="NEON Observatory Blog" xmlUrl="https://www.neonscience.org/impact/observatory-blog" htmlUrl="https://www.neonscience.org/impact/observatory-blog"/>
+
+    <!-- Journals: Flux, Wetlands & Hydrology -->
+    <outline category="Journals" text="Agricultural and Forest Meteorology" title="Agricultural and Forest Meteorology" xmlUrl="https://rss.sciencedirect.com/publication/science/5881" htmlUrl="https://www.sciencedirect.com/journal/agricultural-and-forest-meteorology"/>
+    <outline category="Journals" text="Global Change Biology" title="Global Change Biology" xmlUrl="https://onlinelibrary.wiley.com/rss/journal/10.1111/(ISSN)1365-2486" htmlUrl="https://onlinelibrary.wiley.com/journal/13652486"/>
+    <outline category="Journals" text="JGR: Biogeosciences" title="JGR: Biogeosciences" xmlUrl="https://agupubs.onlinelibrary.wiley.com/feed/21698961/most-recent" htmlUrl="https://agupubs.onlinelibrary.wiley.com/journal/21698961"/>
+    <outline category="Journals" text="Global Biogeochemical Cycles" title="Global Biogeochemical Cycles" xmlUrl="https://agupubs.onlinelibrary.wiley.com/feed/19449224/most-recent" htmlUrl="https://agupubs.onlinelibrary.wiley.com/journal/19449224"/>
+    <outline category="Journals" text="Water Resources Research" title="Water Resources Research" xmlUrl="https://agupubs.onlinelibrary.wiley.com/feed/19447973/most-recent" htmlUrl="https://agupubs.onlinelibrary.wiley.com/journal/19447973"/>
+    <outline category="Journals" text="Biogeosciences (EGU)" title="Biogeosciences (EGU)" xmlUrl="https://www.biogeosciences.net/xml/rss2_0.xml" htmlUrl="https://www.biogeosciences.net/"/>
+    <outline category="Journals" text="Hydrology and Earth System Sciences (HESS)" title="Hydrology and Earth System Sciences (HESS)" xmlUrl="https://www.hydrology-and-earth-system-sciences.net/xml/rss2_0.xml" htmlUrl="https://www.hydrology-and-earth-system-sciences.net/"/>
+    <outline category="Journals" text="Journal of Hydrology" title="Journal of Hydrology" xmlUrl="https://rss.sciencedirect.com/publication/science/5887" htmlUrl="https://www.sciencedirect.com/journal/journal-of-hydrology"/>
+    <outline category="Journals" text="Wetlands" title="Wetlands" xmlUrl="https://link.springer.com/search.rss?facet-journal-id=13157&amp;package=openaccessarticles&amp;facet-content-type=Article" htmlUrl="https://link.springer.com/journal/13157"/>
+
+    <!-- A person of interest -->
+    <outline category="Somone_cool" text="Scott Alexander" title="Scott Alexander (rational reasoning)" type="application/rss+xml" xmlUrl="https://www.astralcodexten.com/feed" htmlUrl="https://www.astralcodexten.com/"/>
+    <outline category="Somone_cool" text="Sam Altman" title="Sam Altman (openAI)" type="rss" xmlUrl="https://blog.samaltman.com/posts.atom" htmlUrl="https://blog.samaltman.com"/>
+
+    <!-- Keyword Alerts -->
+    <outline category="Keyword_Alerts" text="Keyword: Wetland Methane Flux" title="Keyword: Wetland Methane Flux" xmlUrl="PASTE_GENERATED_EUROPE_PMC_OR_PUBMED_RSS_URL_HERE" htmlUrl="https://europepmc.org/"/>
+    <outline category="Keyword_Alerts" text="Keyword: Hydrological Modeling" title="Keyword: Hydrological Modeling" xmlUrl="PASTE_GENERATED_EUROPE_PMC_OR_PUBMED_RSS_URL_HERE" htmlUrl="https://europepmc.org/"/>
+
+    <!-- Wetland & Flux Researchers -->
+    <outline category="Data_science" text="Paul Julian II (Swamp Thing Ecology)" title="Paul Julian II (Swamp Thing Ecology)" xmlUrl="https://swampthingecology.org/index.xml" htmlUrl="https://swampthingecology.org/"/>
+    <outline category="Data_science" text="Peatpedia (Lorna Harris)" title="Peatpedia (Lorna Harris)" xmlUrl="https://peatpedia.substack.com/feed" htmlUrl="https://peatpedia.substack.com/"/>
+    <outline category="Data_science" text="R. Scott Winton (Wetland Biogeochemistry)" title="R. Scott Winton (Wetland Biogeochemistry)" xmlUrl="https://rscottwinton.wordpress.com/feed/" htmlUrl="https://rscottwinton.wordpress.com/"/>
+    <outline category="Data_science" text="Desai Ecometeorology Lab" title="Desai Ecometeorology Lab" xmlUrl="https://flux.aos.wisc.edu/feed/" htmlUrl="https://flux.aos.wisc.edu/"/>
+    <outline category="Data_science" text="Holgerson Lab (Wetland GHG)" title="Holgerson Lab (Wetland GHG)" xmlUrl="https://blogs.cornell.edu/holgersonlab/feed/" htmlUrl="https://blogs.cornell.edu/holgersonlab/"/>
+    <outline category="Data_science" text="Knox Micrometeorology Lab" title="Knox Micrometeorology Lab" xmlUrl="https://blogs.ubc.ca/saraknox/feed/" htmlUrl="https://blogs.ubc.ca/saraknox/"/>
+    <outline category="Data_science" text="California Water Blog" title="California Water Blog" xmlUrl="https://californiawaterblog.com/feed/" htmlUrl="https://californiawaterblog.com/"/>
+<!-- Additional Flux & Wetland Researchers -->
+    <outline category="Data_science" text="Integrative Biometeorology (Camilo Rey-Sanchez)" title="Integrative Biometeorology (Camilo Rey-Sanchez)" xmlUrl="https://ibiomet.com/feed/" htmlUrl="https://ibiomet.com/blog/"/>
+    <outline category="Data_science" text="Natalia Restrepo-Coupe (Tropical Flux)" title="Natalia Restrepo-Coupe (Tropical Flux)" xmlUrl="https://nataliacoupe.wordpress.com/feed/" htmlUrl="https://nataliacoupe.wordpress.com/"/>
+    <outline category="Data_science" text="Landscape Flux Group (UArk)" title="Landscape Flux Group (UArk)" xmlUrl="https://runkle.uark.edu/feed/" htmlUrl="https://runkle.uark.edu/"/>
+    <outline category="Data_science" text="Wetland Resilience Research Group (Scott Davidson)" title="Wetland Resilience Research Group (Scott Davidson)" xmlUrl="https://wetlandresilienceresearchgroup.com/feed/" htmlUrl="https://wetlandresilienceresearchgroup.com/"/>
+    <outline category="Data_science" text="Wetland Biogeochemistry at VCU (Scott Neubauer)" title="Wetland Biogeochemistry at VCU (Scott Neubauer)" xmlUrl="http://scneubauer.com/feed/" htmlUrl="http://scneubauer.com/"/>
+    <outline category="Data_science" text="ICOS Carbon Portal News" title="ICOS Carbon Portal News" xmlUrl="https://www.icos-cp.eu/rss.xml" htmlUrl="https://www.icos-cp.eu/news-and-events/news"/>
+    <outline category="Data_science" text="Hydrowonk Blog" title="Hydrowonk Blog" xmlUrl="https://www.hydrowonk.com/feed" htmlUrl="https://www.hydrowonk.com/"/>
+
+    <!-- Additional Peatland, Biogeochemistry & Hydrology Feeds -->
+    <outline category="Data_science" text="Jens-Arne Subke (Biogeochemistry)" title="Jens-Arne Subke (Biogeochemistry)" xmlUrl="https://jensarnesubke.wordpress.com/feed/" htmlUrl="https://jensarnesubke.wordpress.com/"/>
+    <outline category="Data_science" text="Carbon Readings (Jens Leifeld)" title="Carbon Readings (Jens Leifeld)" xmlUrl="https://jensleifeld.substack.com/feed" htmlUrl="https://jensleifeld.substack.com/"/>
+    <outline category="Data_science" text="Tang Ecosystem &amp; Biogeochemistry Lab" title="Tang Ecosystem &amp; Biogeochemistry Lab" xmlUrl="https://tangecosystem.wordpress.com/feed/" htmlUrl="https://tangecosystem.wordpress.com/"/>
+    <outline category="Data_science" text="The Richardson Lab (Flux &amp; Phenology)" title="The Richardson Lab (Flux &amp; Phenology)" xmlUrl="https://richardson-lab.nau.edu/?feed=rss2" htmlUrl="https://richardson-lab.nau.edu/"/>
+    <outline category="Data_science" text="Marin-Spiotta BiogeoLab" title="Marin-Spiotta BiogeoLab" xmlUrl="https://marinspiotta.wordpress.com/feed/" htmlUrl="https://marinspiotta.wordpress.com/"/>
+    <outline category="Data_science" text="Dominic Royé (Biometeorology &amp; R)" title="Dominic Royé (Biometeorology &amp; R)" xmlUrl="https://dominicroye.github.io/index.xml" htmlUrl="https://dominicroye.github.io/"/>
+    <outline category="Data_science" text="Watershed Notes" title="Watershed Notes" xmlUrl="https://watershednotes.ca/feed/" htmlUrl="https://watershednotes.ca/"/>
+
+  </body>
+</opml>

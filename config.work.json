@@ -1,0 +1,23 @@
+{
+  "site_title": "Work Feeds",
+  "site_description": "Work-related RSS feeds",
+  "site_link": "https://kabiraj404.github.io/rss/work/",
+  "generator": "lovelyRSS/1.0",
+  "update_interval_hours": 6,
+  "other_reader": {
+    "url": "../",
+    "label": "Personal Feeds"
+  },
+  "ui_settings": {
+    "horizontal_menu": true
+  },
+  "output_files": {
+    "rss": "latest_rss.xml",
+    "feeds": "latest_feeds.xml",
+    "html": "index.html"
+  },
+  "max_entries": {
+    "rss": 50,
+    "html": 30
+  }
+}

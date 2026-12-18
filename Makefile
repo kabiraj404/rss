@@ -16,6 +16,7 @@ install:
 build:
 	@echo "Building static site..."
 	uv run python scripts/fetch_feeds.py
+	uv run python scripts/fetch_feeds.py --opml work_feed.opml --config config.work.json --output-dir work --last-run-file work/last_run.json
 
 test:
 	@echo "Running tests..."

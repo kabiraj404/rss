@@ -4,6 +4,10 @@
   "site_link": "https://github.com",
   "generator": "lovelyRSS/1.0",
   "update_interval_hours": 6,
+  "other_reader": {
+    "url": "work/",
+    "label": "Work Feeds"
+  },
   "ui_settings": {
     "horizontal_menu": true
   },
