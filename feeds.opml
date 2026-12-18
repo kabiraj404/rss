@@ -11,8 +11,9 @@
     <outline category="Data_science" text="NOAA Monthly Climate Report " title="NOAA Monthly Climate Report" xmlUrl="https://www.ncei.noaa.gov/access/monitoring/monthly-report/feed.rss" htmlUrl="https://www.ncei.noaa.gov/access/monitoring/monthly-report/"/>
     <outline category="Data_science" text="RealClimate" title="RealClimate" xmlUrl="http://feeds.feedburner.com/realclimate/HYVV" htmlUrl="https://www.realclimate.org"/>
     <outline category="Data_science" text="Science weekly" title="Science weekly" xmlUrl="https://www.science.org/action/showFeed?type=etoc&amp;feed=rss&amp;jc=science" htmlUrl="https://www.science.org/loi/science?af=R"/>
-
-
+    <outline category="Data_science" text="What's new (math)" title="What's new (math)" xmlUrl="https://terrytao.wordpress.com/feed/" htmlUrl="https://terrytao.wordpress.com/"/>
+    <outline category="Data_science" text="Statistical Modeling" title="Statistical Modeling, Inference..." xmlUrl="https://statmodeling.stat.columbia.edu/feed/" htmlUrl="https://statmodeling.stat.columbia.edu/"/>
+    
     <!-- A person of interest -->
     <outline category="Somone_cool" text="Scott Alexander" title="Scott Alexander (rational reasoning)" type="application/rss+xml"  xmlUrl="https://www.astralcodexten.com/feed" htmlUrl="https://www.astralcodexten.com/"/>
     <outline category="Somone_cool" text="Sam Altman" title="Sam Altman (openAI)" type="rss" xmlUrl="https://blog.samaltman.com/posts.atom" htmlUrl="https://blog.samaltman.com"/>
@@ -23,7 +24,7 @@
     <outline category="Somone_cool" text="Judith Curry" title="Judith Curry (climate etc)" xmlUrl="https://judithcurry.com/feed/" htmlUrl="https://judithcurry.com/"/>
     <outline category="Somone_cool" text="Shane Parrish" title="Shane Parrish (farnam street)" xmlUrl="https://www.farnamstreetblog.com/feed/" htmlUrl="https://fs.blog/"/>
     <outline category="Somone_cool" text="Dynomight" title="Dynomight (math n random rant)" xmlUrl="https://dynomight.net/feed.xml" htmlUrl="https://dynomight.net/"/>
-
+    <outline category="Somone_cool" text="Simon_Willison" title="Simon Willison’s Weblog" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/"/>
 
     <!-- Randomly -->
     <outline category="Randomly" text="LessWrong" title="Less Wrong" xmlUrl="http://lesswrong.com/.rss" htmlUrl="https://www.lesswrong.com"/>
@@ -37,7 +38,8 @@
     <outline category="Randomly" text="The Criterion Collection" title="The Criterion Collection" xmlUrl="https://www.criterion.com/feeds/current" htmlUrl="https://www.criterion.com"/>
     <outline category="Randomly" text="XKCD" title="XKCD" type="rss" xmlUrl="https://xkcd.com/atom.xml" htmlUrl="https://xkcd.com/"/>
     <outline category="Randomly" text="Cronicle of Higher Education" title="Cronicle of Higher Education" type="rss" xmlUrl="https://www.chronicle.com/index.atom" htmlUrl="https://www.chronicle.com/"/>
-
+    <outline category="Randomly" text="The Point Magazine" title="The Point Magazine" type="rss" xmlUrl="https://thepointmag.com/feed/" htmlUrl="https://thepointmag.com/magazine/"/>
+    <outline category="Randomly" text="Works in Progress Newsletter" title="Works in Progress Newsletter" type="rss" xmlUrl="https://www.worksinprogress.news/feed" htmlUrl="https://www.worksinprogress.news/"/>
 
     <!-- photos -->
     <outline category="Photogenic" text="The Atlantic Photo of the Week" title="The Atlantic Photo of the Week" xmlUrl="https://www.theatlantic.com/feed/photography/" htmlUrl="https://www.theatlantic.com/photography/"/>
