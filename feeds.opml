@@ -5,14 +5,6 @@
     <dateCreated>Sat, 13 Sep 2025 17:13:50 GMT</dateCreated>
   </head>
   <body>
-    <!-- Data and science -->
-    <outline category="Data_science" text="…and Then There&#39;s Physics" title="…and Then There&#39;s Physics" xmlUrl="http://andthentheresphysics.wordpress.com/feed/" htmlUrl="https://andthentheresphysics.wordpress.com"/>
-    <outline category="Data_science" text="Skeptical Science" title="Skeptical Science" xmlUrl="http://skepticalscience.com/feed.xml" htmlUrl="https://skepticalscience.com/"/>
-    <outline category="Data_science" text="NOAA Monthly Climate Report " title="NOAA Monthly Climate Report" xmlUrl="https://www.ncei.noaa.gov/access/monitoring/monthly-report/feed.rss" htmlUrl="https://www.ncei.noaa.gov/access/monitoring/monthly-report/"/>
-    <outline category="Data_science" text="RealClimate" title="RealClimate" xmlUrl="http://feeds.feedburner.com/realclimate/HYVV" htmlUrl="https://www.realclimate.org"/>
-    <outline category="Data_science" text="Science weekly" title="Science weekly" xmlUrl="https://www.science.org/action/showFeed?type=etoc&amp;feed=rss&amp;jc=science" htmlUrl="https://www.science.org/loi/science?af=R"/>
-    <outline category="Data_science" text="What's new (math)" title="What's new (math)" xmlUrl="https://terrytao.wordpress.com/feed/" htmlUrl="https://terrytao.wordpress.com/"/>
-    <outline category="Data_science" text="Statistical Modeling" title="Statistical Modeling, Inference..." xmlUrl="https://statmodeling.stat.columbia.edu/feed/" htmlUrl="https://statmodeling.stat.columbia.edu/"/>
     
     <!-- A person of interest -->
     <outline category="Somone_cool" text="Scott Alexander" title="Scott Alexander (rational reasoning)" type="application/rss+xml"  xmlUrl="https://www.astralcodexten.com/feed" htmlUrl="https://www.astralcodexten.com/"/>
