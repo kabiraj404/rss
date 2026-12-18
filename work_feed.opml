@@ -55,7 +55,7 @@
     <outline category="Government" text="News_The White House" title="News_The White House" type="rss" version="RSS" htmlUrl="https://www.whitehouse.gov/news/" xmlUrl="https://www.whitehouse.gov/news//feed"/>
 
     <!-- Keyword Alerts -->
-    <outline category="Keyword_Alerts" text="Wetland Fluxes modeling" title="Wetland Fluxes modeling" type="rss" version="RSS" htmlUrl="https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=forested%20wetland%20fluxes%20modeling" xmlUrl="https://news.google.com/home?hl=en-US&gl=US&ceid=US%3Aen"/>
+    <outline category="Keyword_Alerts" text="Wetland Fluxes modeling" title="Wetland Fluxes modeling" type="rss" version="RSS" htmlUrl="https://news.google.com/search?q=forested%20wetland%20fluxes%20modeling&amp;hl=en-US&amp;gl=US" xmlUrl="https://news.google.com/rss/search?q=forested%20wetland%20fluxes%20modeling&amp;hl=en-US&amp;gl=US&amp;ceid=US%3Aen"/>
 
 
   </body>
