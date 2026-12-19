@@ -566,13 +566,13 @@ class RSSHub:
             )
             entries_by_feed_data[feed_url].append(entry_copy)
 
-        # Sort entries within each feed and limit to 10 latest
+        # Sort entries within each feed and apply the configured HTML limit
         for feed_url in entries_by_feed_data:
             entries_by_feed_data[feed_url] = sorted(
                 entries_by_feed_data[feed_url],
                 key=lambda x: x.get("published_parsed") or "0",
                 reverse=True,
-            )[:10]
+            )[: self.config["max_entries"]["html"]]
 
         # Prepare template data
         site_link = self.config.get("site_link", "")

@@ -18,6 +18,6 @@
   },
   "max_entries": {
     "rss": 50,
-    "html": 30
+    "html": 10
   }
 }

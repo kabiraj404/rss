@@ -51,7 +51,7 @@
     <outline category="NWA_News" text="News_The White House" title="News_The White House" type="rss" version="RSS" htmlUrl="https://www.whitehouse.gov/news/" xmlUrl="https://www.whitehouse.gov/news//feed"/>
 
     <!-- Keyword Alerts -->
-    <outline category="Alerts" text="Wetland Fluxes modeling" title="Wetland Fluxes modeling" type="rss" version="RSS" htmlUrl="https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&oc=11&q=wetlands%20carbon" xmlUrl="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen"/>
+    <outline category="Alerts" text="Wetlands carbon" title="Wetlands carbon" type="rss" version="RSS" htmlUrl="https://news.google.com/search?hl=en-US&amp;gl=US&amp;ceid=US%3Aen&amp;q=wetlands%20carbon" xmlUrl="https://news.google.com/rss/search?hl=en-US&amp;gl=US&amp;ceid=US%3Aen&amp;q=wetlands%20carbon"/>
 
 
   </body>

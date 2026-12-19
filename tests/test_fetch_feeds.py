@@ -344,6 +344,27 @@ def test_generate_site_data_includes_latest_entries(hub):
     assert site_data["latest_entries"][0]["title"] == "Entry 1"
 
 
+def test_generate_site_data_limits_entries_per_feed_by_html_config(hub):
+    hub.config["max_entries"]["html"] = 2
+    hub.all_entries = [
+        feedparser.FeedParserDict(
+            {
+                "title": f"Entry {index}",
+                "published_parsed": (2023, 10, index, 10, 0, 0, 0, 0, 0),
+                "feed_url": "http://example.com/feed1.xml",
+            }
+        )
+        for index in range(1, 4)
+    ]
+
+    site_data = hub.generate_site_data()
+
+    assert [
+        entry["title"]
+        for entry in site_data["entries_by_feed"]["http://example.com/feed1.xml"]
+    ] == ["Entry 3", "Entry 2"]
+
+
 def test_latest_articles_keep_ten_per_category_per_day(hub):
     entries = []
     today = datetime.now(timezone.utc).date()
