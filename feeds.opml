@@ -18,12 +18,12 @@
     <outline category="Somone_cool" text="Dynomight" title="Dynomight (math n random rant)" xmlUrl="https://dynomight.net/feed.xml" htmlUrl="https://dynomight.net/"/>
     <outline category="Somone_cool" text="Simon_Willison" title="Simon Willison’s Weblog" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/"/>
 
-    <!-- Randomly -->
-    <outline category="Randomly" text="LessWrong" title="Less Wrong" xmlUrl="http://lesswrong.com/.rss" htmlUrl="https://www.lesswrong.com"/>
-    <outline category="Randomly" text="Brain Pickings" title="Brain Pickings" xmlUrl="https://feeds.feedburner.com/brainpickings/rss" htmlUrl="https://www.themarginalian.org"/>
+    <!-- Daily -->
+    <outline category="Daily" text="LessWrong" title="Less Wrong" xmlUrl="http://lesswrong.com/.rss" htmlUrl="https://www.lesswrong.com"/>
+    <outline category="Daily" text="Brain Pickings" title="Brain Pickings" xmlUrl="https://feeds.feedburner.com/brainpickings/rss" htmlUrl="https://www.themarginalian.org"/>
     <outline category="Randomly" text="Incremental forgetting" title="Incremental forgetting" xmlUrl="https://blog.incrementalforgetting.tech/feed" htmlUrl="https://blog.incrementalforgetting.tech"/>
     <outline category="Randomly" text="Aeon | a world of ideas" title="Aeon | a world of ideas" xmlUrl="https://aeon.co/feed" htmlUrl="https://aeon.co"/>
-    <outline category="Randomly" text="Arts &#38; Letters Daily" title="Arts &#38; Letters Daily" type="rss" xmlUrl="https://www.aldaily.com/feed/" htmlUrl="https://www.aldaily.com/"/>
+    <outline category="Daily" text="Arts &#38; Letters Daily" title="Arts &#38; Letters Daily" type="rss" xmlUrl="https://www.aldaily.com/feed/" htmlUrl="https://www.aldaily.com/"/>
     <!-- <outline category="Randomly" text="The nexus" title="The nexus" type="rss" xmlUrl="https://www.thenexus.media/rss/" htmlUrl="https://www.thenexus.media/"/> -->
     <!-- <outline category="Randomly" text="Permanent Style" title="Permanent Style" xmlUrl="https://www.permanentstyle.com/feed" htmlUrl="https://www.permanentstyle.com/"/> -->
     <outline category="Randomly" text="The MIT Press Reader" title="The MIT Press Reader" xmlUrl="https://thereader.mitpress.mit.edu/feed/" htmlUrl="https://thereader.mitpress.mit.edu/"/>
@@ -47,8 +47,8 @@
     <outline category="Periodicals" text="NYT magazine" title="NYT magazine" xmlUrl="https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/section/magazine/rss.xml" htmlUrl="https://www.nytimes.com/section/magazine"/>
     <!-- <outline category="Periodicals" text="News Minimalist" title="News Minimalist" xmlUrl="https://rss.beehiiv.com/feeds/4aF2pGVAEN.xml" htmlUrl="https://www.notboring.co/"/> -->
     <outline category="Periodicals" text="60 minutes" title="60 minutes" xmlUrl="https://www.cbsnews.com/latest/rss/60-minutes-full-episodes" htmlUrl="https://www.cbsnews.com/60-minutes/"/>
-    <outline category="Periodicals" text="Best stories (HN)" title="Best stories (HN)"  type="application/rss+xml" xmlUrl="https://hnrss.org/best" htmlUrl="https://news.ycombinator.com/best"/>
-    <outline category="Periodicals" text="TLDR" title="TLDR"  type="application/rss+xml" xmlUrl="https://tldr.tech/rss" htmlUrl="https://tldr.tech/"/>
+    <outline category="Daily" text="Best stories (HN)" title="Best stories (HN)"  type="application/rss+xml" xmlUrl="https://hnrss.org/best" htmlUrl="https://news.ycombinator.com/best"/>
+    <outline category="Daily" text="TLDR" title="TLDR"  type="application/rss+xml" xmlUrl="https://tldr.tech/rss" htmlUrl="https://tldr.tech/"/>
 
   </body>
 </opml>

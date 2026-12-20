@@ -12,7 +12,7 @@
     <outline category="Sciency" text="RealClimate" title="RealClimate" xmlUrl="http://feeds.feedburner.com/realclimate/HYVV" htmlUrl="https://www.realclimate.org"/>
     <outline category="Sciency" text="AGU Eos" title="AGU Eos" xmlUrl="https://eos.org/feed" htmlUrl="https://eos.org/"/>
     <outline category="Sciency" text="California Water Blog" title="California Water Blog" xmlUrl="https://californiawaterblog.com/feed/" htmlUrl="https://californiawaterblog.com/"/>
-
+    <outline category="Sciency" text="Science Careers" title="Science Careers" xmlUrl="https://www.science.org/digital-feed/careers-articles" htmlUrl="https://www.science.org//careers/articles"/>
 
     <!-- I can't math today -->
     <outline category="Mathy" text="What's new (math)" title="What's new (math)" xmlUrl="https://terrytao.wordpress.com/feed/" htmlUrl="https://terrytao.wordpress.com/"/>
@@ -38,20 +38,18 @@
     <outline category="Journals" text="Agricultural and Forest Meteorology" title="Agricultural and Forest Meteorology" type="rss" version="RSS" htmlUrl="https://www.sciencedirect.com/journal/agricultural-and-forest-meteorology" xmlUrl="https://rss.sciencedirect.com/publication/science/01681923"/>
     <outline category="Journals" text="Nature Communications" title="Nature Communications" type="rss" version="RSS" htmlUrl="http://feeds.nature.com/commsenv/rss/current" xmlUrl="https://www.nature.com/commsenv.rss"/>
     <outline category="Journals" text="New Phytologist" title="New Phytologist" type="rss" version="RSS" htmlUrl="https://nph.onlinelibrary.wiley.com/journal/14698137?af=R" xmlUrl="https://nph.onlinelibrary.wiley.com/action/showFeed?type=etoc&amp;feed=rss&amp;jc=14698137"/>
+    <outline category="Journals" text="Wetlands" title="Wetlands" type="rss" version="RSS" htmlUrl="https://link.springer.com/journal/13157?af=R" xmlUrl="https://link.springer.com/journal/13157/feeds/rss/current"/>
+    <outline category="Journals" text="Nature Climate Change" title="Nature Climate Change" type="rss" version="RSS" htmlUrl="https://www.nature.com/nclimate/rss/latest_issue" xmlUrl="https://feeds.nature.com/nclimate/rss/current"/>
 
 		<!-- Opening -->
-		<outline category="Hustle" text="AGU career" title="AGU career" type="rss" version="RSS" htmlUrl="https://findajob.agu.org/jobsrss/?countrycode=US" xmlUrl="https://findajob.agu.org/jobsrss/?countrycode=US"/>
-		<outline category="Hustle" text="Science careers jobs" title="Science careers jobs" type="rss" version="RSS" htmlUrl="https://jobs.sciencecareers.org/jobsrss/?countrycode=US" xmlUrl="https://jobs.sciencecareers.org/jobsrss/?countrycode=US"/>
-		<outline category="Hustle" text="Postdoctoral Jobs" title="Postdoctoral Jobs" type="rss" version="RSS" htmlUrl="https://jobs.ornl.gov/go/Postdoctoral-Jobs/4537100/" xmlUrl="https://jobs.ornl.gov/services/rss/category/?catid=4537100"/>
+		<outline category="ZeroHour" text="AGU career" title="AGU career" type="rss" version="RSS" htmlUrl="https://findajob.agu.org/jobsrss/?countrycode=US" xmlUrl="https://findajob.agu.org/jobsrss/?countrycode=US"/>
+		<outline category="ZeroHour" text="Science careers jobs" title="Science careers jobs" type="rss" version="RSS" htmlUrl="https://jobs.sciencecareers.org/jobsrss/?countrycode=US" xmlUrl="https://jobs.sciencecareers.org/jobsrss/?countrycode=US"/>
+		<outline category="ZeroHour" text="Postdoctoral Jobs" title="Postdoctoral Jobs" type="rss" version="RSS" htmlUrl="https://jobs.ornl.gov/go/Postdoctoral-Jobs/4537100/" xmlUrl="https://jobs.ornl.gov/services/rss/category/?catid=4537100"/>
 	
 		<!-- NWA news -->
-    <outline category="NWA_News" text="Fayetteville Flyer » Feed" title="Fayetteville Flyer » Feed" type="rss" version="RSS" htmlUrl="https://fayettevilleflyer.com/" xmlUrl="https://fayettevilleflyer.com/feed/"/>
-    <outline category="NWA_News" text="NWA Daily RSS Feed" title="NWA Daily RSS Feed" type="rss" version="RSS" htmlUrl="https://www.nwadaily.com/" xmlUrl="https://rss.beehiiv.com/feeds/Itc4wYx872.xml"/>
     <outline category="NWA_News" text="Press Releases" title="Press Releases" type="rss" version="RSS" htmlUrl="https://www.state.gov/" xmlUrl="https://www.state.gov/rss-feed/press-releases/feed/"/>
     <outline category="NWA_News" text="News_The White House" title="News_The White House" type="rss" version="RSS" htmlUrl="https://www.whitehouse.gov/news/" xmlUrl="https://www.whitehouse.gov/news//feed"/>
-
-    <!-- Keyword Alerts -->
-    <outline category="Alerts" text="Wetlands carbon" title="Wetlands carbon" type="rss" version="RSS" htmlUrl="https://news.google.com/search?hl=en-US&amp;gl=US&amp;ceid=US%3Aen&amp;q=wetlands%20carbon" xmlUrl="https://news.google.com/rss/search?hl=en-US&amp;gl=US&amp;ceid=US%3Aen&amp;q=wetlands%20carbon"/>
+    <outline category="NWA_News" text="Wetlands carbon" title="Wetlands carbon" type="rss" version="RSS" htmlUrl="https://news.google.com/search?hl=en-US&amp;gl=US&amp;ceid=US%3Aen&amp;q=wetlands%20carbon" xmlUrl="https://news.google.com/rss/search?hl=en-US&amp;gl=US&amp;ceid=US%3Aen&amp;q=wetlands%20carbon"/>
 
 
   </body>
